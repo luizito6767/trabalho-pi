@@ -11,8 +11,12 @@ export class App {
 
 
 
-  nome = 'Carlos';
-  idade = 25;
-  curso = 'Sistemas de Informação';
-  
+  nome = 'Rafael Rosa';
+  idade = 21;
+  curso = 'Engenharia de Software';
+
+  produto = 'Teclado';
+  preco = 150;
+  quantidade = 3;
+
 }
