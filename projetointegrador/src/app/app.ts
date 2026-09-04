@@ -8,4 +8,11 @@ import { Component, signal } from '@angular/core';
 })
 export class App {
   protected readonly title = signal('projetointegrador');
+
+
+
+  nome = 'Carlos';
+  idade = 25;
+  curso = 'Sistemas de Informação';
+  
 }
