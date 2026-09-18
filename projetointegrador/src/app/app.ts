@@ -51,7 +51,7 @@ export class App {
 
 
   produtoCadastro = '';
-  precoCadastro = '';
-  quantidadeCadastro = '';
+  precoCadastro: number = 0;
+  quantidadeCadastro: number = 0;
 }
 
