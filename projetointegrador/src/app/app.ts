@@ -15,8 +15,43 @@ export class App {
   idade = 21;
   curso = 'Engenharia de Software';
 
+
   produto = 'Teclado';
   preco = 150;
-  quantidade = 3;
+  estoque = 3;
 
+
+  imagemProduto = 'https://images.pexels.com/photos/30716697/pexels-photo-30716697.jpeg';
+  descricaoImagem = 'Foto de exemplo';
+
+
+  formularioValido = true;
+
+
+  curtidas = 0;
+  curtir() {
+    this.curtidas++;
 }
+
+
+   quantidade = 0;
+  incrementar() {
+    this.quantidade++;
+  }
+
+
+  decrementar() {
+    if (this.quantidade > 0) {
+      this.quantidade--;
+    }
+  }
+
+
+  nomeDigitado = '';
+
+
+  produtoCadastro = '';
+  precoCadastro = '';
+  quantidadeCadastro = '';
+}
+
