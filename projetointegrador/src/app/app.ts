@@ -53,5 +53,8 @@ export class App {
   produtoCadastro = '';
   precoCadastro: number = 0;
   quantidadeCadastro: number = 0;
+
+  loja = "loja angular pai";
+
 }
 
